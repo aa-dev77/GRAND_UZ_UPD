@@ -1,9 +1,9 @@
 {
   "clientVersionCode": 11,
-  "URL_CLIENT": "https://github.com/aa-dev77/GRAND_UZ_UPD/releases/download/v1/GrandUZ.apk",
+  "URL_CLIENT": "https://github.com/aa-dev77/GRAND_UZ_UPD/releases/download/v11/GrandUZ.apk",
   "clientSha256": "",
   "gameFilesVersionCode": 1,
-  "URL_GAME_FILES": "https://github.com/aa-dev77/GRAND_UZ_UPD/releases/download/v1/game.zip",
+  "URL_GAME_FILES": "https://github.com/aa-dev77/GRAND_UZ_UPD/releases/download/v11/game.zip",
   "gameFilesSha256": "732e18594120686886702e463a0e8871a36df79933b24fa82d19c8cadf1167a7",
   "updateFromVersionCode": 0,
   "URL_GAME_FILES_UPD": "",
