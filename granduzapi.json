@@ -1,13 +1,13 @@
 {
-  "clientVersionCode": 11,
-  "URL_CLIENT": "https://github.com/aa-dev77/GRAND_UZ_UPD/releases/download/v11/GrandUZ.apk",
-  "clientSha256": "",
-  "gameFilesVersionCode": 2,
+  "clientVersionCode": 12,
+  "URL_CLIENT": "https://github.com/aa-dev77/GRAND_UZ_UPD/releases/download/cache-v4/GrandUZ.apk",
+  "clientSha256": "6cf858311dabef495622a6756194493667c37a75a40f66a966855dd659c78651",
+  "gameFilesVersionCode": 4,
   "URL_GAME_FILES": "https://github.com/aa-dev77/GRAND_UZ_UPD/releases/download/cache-v2/update.zip",
   "gameFilesSha256": "885f2e3de0d6029d6d2ef34bd7eab18676083d9c25d05b0a4b5608488b89a6c2",
-  "updateFromVersionCode": 1,
-  "URL_GAME_FILES_UPD": "https://github.com/aa-dev77/GRAND_UZ_UPD/releases/download/cache-v2/update-1-2.zip",
-  "updateSha256": "1f839871696360ff023e2a82f8d36ab560c7ff3f3280cb4b84b7a6aaa18cfc74",
+  "updateFromVersionCode": 2,
+  "URL_GAME_FILES_UPD": "https://github.com/aa-dev77/GRAND_UZ_UPD/releases/download/cache-v4/update.zip",
+  "updateSha256": "d558aa14914cb5a011ad6e09e0fe59ab335959f7f396bd206172dc07eed25863",
   "servers": [
     {
       "id": 1,
@@ -23,5 +23,13 @@
   "URL_TELEGRAM": "",
   "URL_VK": "",
   "URL_DISCORD": "",
-  "URL_YOUTUBE": ""
+  "URL_YOUTUBE": "",
+  "fullCacheVersionCode": 2,
+  "previousPatchBase": 1,
+  "previousPatchUrl": "https://github.com/aa-dev77/GRAND_UZ_UPD/releases/download/cache-v2/update-1-2.zip",
+  "previousPatchSha256": "1f839871696360ff023e2a82f8d36ab560c7ff3f3280cb4b84b7a6aaa18cfc74",
+  "updateFromVersions": [
+    2,
+    3
+  ]
 }
