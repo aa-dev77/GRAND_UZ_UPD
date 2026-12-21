@@ -2,14 +2,19 @@
   "clientVersionCode": 11,
   "URL_CLIENT": "https://github.com/aa-dev77/GRAND_UZ_UPD/releases/download/v11/GrandUZ.apk",
   "clientSha256": "",
-  "gameFilesVersionCode": 1,
-  "URL_GAME_FILES": "https://github.com/aa-dev77/GRAND_UZ_UPD/releases/download/v11/game.zip",
-  "gameFilesSha256": "6D997E4F8BDA9F45F6D6C7AEC3EB201DFCB4866724E8CD10253BACFF71D12EB5",
-  "updateFromVersionCode": 0,
-  "URL_GAME_FILES_UPD": "",
-  "updateSha256": "",
+  "gameFilesVersionCode": 2,
+  "URL_GAME_FILES": "https://github.com/aa-dev77/GRAND_UZ_UPD/releases/download/cache-v2/update.zip",
+  "gameFilesSha256": "885f2e3de0d6029d6d2ef34bd7eab18676083d9c25d05b0a4b5608488b89a6c2",
+  "updateFromVersionCode": 1,
+  "URL_GAME_FILES_UPD": "https://github.com/aa-dev77/GRAND_UZ_UPD/releases/download/cache-v2/update-1-2.zip",
+  "updateSha256": "1f839871696360ff023e2a82f8d36ab560c7ff3f3280cb4b84b7a6aaa18cfc74",
   "servers": [
-    { "id": 1, "name": "GRAND UZ", "ip": "141.145.156.162", "port": 7777 }
+    {
+      "id": 1,
+      "name": "GRAND UZ",
+      "ip": "141.145.156.162",
+      "port": 7777
+    }
   ],
   "news": [],
   "URL_FORUM": "",
