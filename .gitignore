@@ -1,0 +1,10 @@
+tools/
+server/
+release/
+cache/
+*.jks
+*.keystore
+local.properties
+**/build/
+**/.gradle/
+**/.cxx/

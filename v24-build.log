@@ -1,0 +1,71 @@
+
+> Configure project :app
+WARNING: The option setting 'android.overridePathCheck=true' is experimental.
+The current default is 'false'.
+
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preVer_releaseReleaseBuild UP-TO-DATE
+> Task :app:mergeVer_releaseReleaseJniLibFolders UP-TO-DATE
+> Task :app:mergeVer_releaseReleaseNativeLibs UP-TO-DATE
+> Task :app:stripVer_releaseReleaseDebugSymbols UP-TO-DATE
+> Task :app:extractVer_releaseReleaseNativeSymbolTables UP-TO-DATE
+> Task :app:mergeVer_releaseReleaseNativeDebugMetadata UP-TO-DATE
+> Task :app:checkVer_releaseReleaseDuplicateClasses UP-TO-DATE
+> Task :app:generateVer_releaseReleaseBuildConfig
+> Task :app:javaPreCompileVer_releaseRelease UP-TO-DATE
+> Task :app:checkVer_releaseReleaseAarMetadata UP-TO-DATE
+> Task :app:generateVer_releaseReleaseResValues UP-TO-DATE
+> Task :app:mapVer_releaseReleaseSourceSetPaths UP-TO-DATE
+> Task :app:generateVer_releaseReleaseResources UP-TO-DATE
+> Task :app:mergeVer_releaseReleaseResources UP-TO-DATE
+> Task :app:packageVer_releaseReleaseResources UP-TO-DATE
+> Task :app:parseVer_releaseReleaseLocalResources UP-TO-DATE
+> Task :app:createVer_releaseReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksVer_releaseRelease UP-TO-DATE
+> Task :app:processVer_releaseReleaseMainManifest
+> Task :app:processVer_releaseReleaseManifest
+> Task :app:desugarVer_releaseReleaseFileDependencies UP-TO-DATE
+> Task :app:mergeExtDexVer_releaseRelease UP-TO-DATE
+> Task :app:mergeVer_releaseReleaseArtProfile UP-TO-DATE
+> Task :app:mergeVer_releaseReleaseShaders UP-TO-DATE
+> Task :app:compileVer_releaseReleaseShaders NO-SOURCE
+> Task :app:generateVer_releaseReleaseAssets UP-TO-DATE
+> Task :app:mergeVer_releaseReleaseAssets UP-TO-DATE
+> Task :app:compressVer_releaseReleaseAssets UP-TO-DATE
+> Task :app:collectVer_releaseReleaseDependencies UP-TO-DATE
+> Task :app:sdkVer_releaseReleaseDependencyData UP-TO-DATE
+> Task :app:processVer_releaseReleaseManifestForPackage
+> Task :app:validateSigningVer_releaseRelease UP-TO-DATE
+> Task :app:writeVer_releaseReleaseAppMetadata UP-TO-DATE
+> Task :app:writeVer_releaseReleaseSigningConfigVersions UP-TO-DATE
+> Task :app:processVer_releaseReleaseResources
+
+> Task :app:compileVer_releaseReleaseJavaWithJavac
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+3 warnings
+
+> Task :app:dexBuilderVer_releaseRelease
+> Task :app:mergeVer_releaseReleaseGlobalSynthetics UP-TO-DATE
+> Task :app:processVer_releaseReleaseJavaRes UP-TO-DATE
+> Task :app:mergeVer_releaseReleaseJavaResource UP-TO-DATE
+> Task :app:optimizeVer_releaseReleaseResources
+> Task :app:mergeDexVer_releaseRelease
+> Task :app:compileVer_releaseReleaseArtProfile
+> Task :app:packageVer_releaseRelease
+> Task :app:createVer_releaseReleaseApkListingFileRedirect
+> Task :app:assembleVer_releaseRelease
+
+[Incubating] Problems report is available at: file:///C:/Users/hp/Desktop/%D0%9D%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0/GrandUZ-New/launcher/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.0-milestone-1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 12s
+41 actionable tasks: 13 executed, 28 up-to-date

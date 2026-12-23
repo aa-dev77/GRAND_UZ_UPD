@@ -1,0 +1,38 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:visibility="gone" android:clickable="true" android:background="#38070B14">
+    <LinearLayout android:id="@+id/main_input" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_gravity="bottom"
+        android:layout_marginHorizontal="10dp" android:layout_marginBottom="5dp"
+        android:background="@drawable/gu_input_panel" android:orientation="vertical"
+        android:padding="6dp" android:clickable="true">
+        <TextView android:id="@+id/gu_input_title" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:paddingHorizontal="10dp"
+            android:paddingBottom="4dp" android:singleLine="true" android:ellipsize="end"
+            android:textColor="#FFADC5" android:textSize="13sp" android:textStyle="bold"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="44dp"
+            android:gravity="center_vertical" android:orientation="horizontal">
+            <TextView android:id="@+id/main_but_input_slash" style="@style/GuInputKey"
+                android:text="/" android:contentDescription="Buyruq" android:textColor="#FF6089"/>
+            <EditText android:id="@+id/main_et_input" android:layout_width="0dp"
+                android:layout_weight="1" android:layout_height="match_parent"
+                android:background="@drawable/gu_input_field" android:paddingHorizontal="12dp"
+                android:textColor="#FFFFFF" android:textColorHint="#B4B9CA"
+                android:textColorHighlight="#88EB2861" android:textSize="16sp"
+                android:singleLine="true" android:gravity="center_vertical|start"
+                android:inputType="textShortMessage|textNoSuggestions" android:saveEnabled="false"
+                android:importantForAutofill="no" android:scrollHorizontally="true"
+                android:imeOptions="actionSend|flagNoExtractUi|flagNoFullscreen"/>
+            <TextView android:id="@+id/main_but_input_prev" style="@style/GuInputKey"
+                android:text="↑" android:contentDescription="Oldingi xabar"/>
+            <TextView android:id="@+id/main_but_input_next" style="@style/GuInputKey"
+                android:text="↓" android:contentDescription="Keyingi xabar"/>
+            <TextView android:id="@+id/gu_input_send" style="@style/GuInputKey"
+                android:layout_width="wrap_content" android:minWidth="70dp" android:layout_marginStart="5dp"
+                android:paddingHorizontal="13dp" android:textSize="14sp"
+                android:background="@drawable/gu_input_send" android:text="Yuborish"/>
+            <TextView android:id="@+id/gu_input_close" style="@style/GuInputKey"
+                android:text="×" android:contentDescription="Yopish"/>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:src="@drawable/launcher_home_background" android:tint="#AB18081A"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"/>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/server_list"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        app:layout_constraintEnd_toEndOf="@+id/end_v_line"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/start_v_line"
+        tools:layout_editor_absoluteY="386dp">
+
+        <LinearLayout android:gravity="center" android:orientation="vertical"
+            android:id="@+id/server_two"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/rose_idle"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintHeight_percent="0.6"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_percent="0.3" >
+ <ImageView android:layout_width="@dimen/_35sdp" android:layout_height="@dimen/_24sdp" android:src="@drawable/uz_motion" android:alpha="0.45"/>
+ <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="GRAND UZ" android:textColor="#FFFFFF" android:fontFamily="@font/montserrat_bolditalic" android:textSize="@dimen/_10sdp"/>
+ <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="02" android:textColor="#FFFFFF" android:fontFamily="@font/montserrat_black" android:textSize="@dimen/_30sdp"/>
+ <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9dp" android:text="YOPIQ" android:textColor="#FFFFFF" android:fontFamily="@font/montserrat_semibold" android:textSize="@dimen/_9sdp"/>
+</LinearLayout>
+
+        <ImageView
+            android:id="@+id/imageView1"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginBottom="@dimen/_8sdp"
+            android:background="@drawable/rose_social"
+            app:layout_constraintBottom_toTopOf="@+id/server_one"
+            app:layout_constraintEnd_toEndOf="@+id/server_one"
+            app:layout_constraintHeight_percent="0.09"
+            app:layout_constraintStart_toStartOf="@+id/server_one"
+            app:layout_constraintWidth_percent="0.29" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/montserrat_semibold"
+            android:text="Serverni tanlang"
+            android:textColor="#ffffff"
+            android:textSize="13sp"
+            app:layout_constraintBottom_toBottomOf="@+id/imageView1"
+            app:layout_constraintEnd_toEndOf="@+id/imageView1"
+            app:layout_constraintStart_toStartOf="@+id/imageView1"
+            app:layout_constraintTop_toTopOf="@+id/imageView1" />
+
+        <LinearLayout android:gravity="center" android:orientation="vertical"
+            android:id="@+id/server_one"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/rose_card"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/server_three"
+            app:layout_constraintHeight_percent="0.6"
+            app:layout_constraintStart_toEndOf="@+id/server_two"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_percent="0.3" >
+ <ImageView android:layout_width="@dimen/_35sdp" android:layout_height="@dimen/_24sdp" android:src="@drawable/uz_motion" android:alpha="1"/>
+ <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="GRAND UZ" android:textColor="#FFFFFF" android:fontFamily="@font/montserrat_bolditalic" android:textSize="@dimen/_10sdp"/>
+ <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="01" android:textColor="#FFFFFF" android:fontFamily="@font/montserrat_black" android:textSize="@dimen/_30sdp"/>
+ <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9dp" android:text="ULANISH" android:textColor="#FFFFFF" android:fontFamily="@font/montserrat_semibold" android:textSize="@dimen/_9sdp"/>
+</LinearLayout>
+
+        <LinearLayout android:gravity="center" android:orientation="vertical"
+            android:id="@+id/server_three"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/rose_idle"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHeight_percent="0.6"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_percent="0.3" >
+ <ImageView android:layout_width="@dimen/_35sdp" android:layout_height="@dimen/_24sdp" android:src="@drawable/uz_motion" android:alpha="0.45"/>
+ <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="GRAND UZ" android:textColor="#FFFFFF" android:fontFamily="@font/montserrat_bolditalic" android:textSize="@dimen/_10sdp"/>
+ <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="03" android:textColor="#FFFFFF" android:fontFamily="@font/montserrat_black" android:textSize="@dimen/_30sdp"/>
+ <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9dp" android:text="YOPIQ" android:textColor="#FFFFFF" android:fontFamily="@font/montserrat_semibold" android:textSize="@dimen/_9sdp"/>
+</LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/back_btn"
+        android:background="@drawable/launcher_home_play"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="@dimen/_10sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.125"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintWidth_percent="0.29">
+        <LinearLayout
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <TextView
+                android:textSize="11sp"
+                android:textColor="#ffffffff"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Menyuga qaytish"
+                android:textAllCaps="true"
+                android:fontFamily="@font/montserrat_semibold"/>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.Guideline
+        android:orientation="vertical"
+        android:id="@+id/start_v_line"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintGuide_percent="0.12"/>
+    <androidx.constraintlayout.widget.Guideline
+        android:orientation="vertical"
+        android:id="@+id/end_v_line"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintGuide_percent="0.88"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

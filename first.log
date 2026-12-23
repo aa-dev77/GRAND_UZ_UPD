@@ -1,0 +1,1058 @@
+Starting a Gradle Daemon, 3 busy and 1 incompatible and 1 stopped Daemons could not be reused, use --status for details
+
+> Configure project :app
+WARNING: The option setting 'android.overridePathCheck=true' is experimental.
+The current default is 'false'.
+
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preVer_releaseReleaseBuild UP-TO-DATE
+
+> Task :app:configureCMakeRelWithDebInfo[arm64-v8a]
+[CXX5304] This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+[CXX5304] This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+[CXX5304] package.xml parsing problem. unexpected element (uri:"", local:"abis"). Expected elements are <{}vendor>,<{}codename>,<{}base-extension>,<{}abi>,<{}api-level>,<{}extension-level>,<{}tag>
+[CXX5304] package.xml parsing problem. unexpected element (uri:"", local:"abis"). Expected elements are <{}vendor>,<{}codename>,<{}base-extension>,<{}abi>,<{}api-level>,<{}extension-level>,<{}tag>
+[CXX5304] package.xml parsing problem. unexpected element (uri:"", local:"translatedAbis"). Expected elements are <{}vendor>,<{}codename>,<{}base-extension>,<{}abi>,<{}api-level>,<{}extension-level>,<{}tag>
+[CXX5304] package.xml parsing problem. unexpected element (uri:"", local:"translatedAbis"). Expected elements are <{}vendor>,<{}codename>,<{}base-extension>,<{}abi>,<{}api-level>,<{}extension-level>,<{}tag>
+C/C++: CMake Warning (dev) in CMakeLists.txt:
+C/C++:   No project() command is present.  The top-level CMakeLists.txt file must
+C/C++:   contain a literal, direct call to the project() command.  Add a line of
+C/C++:   code such as
+C/C++:     project(ProjectName)
+C/C++:   near the top of the file, but after cmake_minimum_required().
+C/C++:   CMake is pretending there is a "project(Project)" command on the first
+C/C++:   line.
+C/C++: This warning is for project developers.  Use -Wno-dev to suppress it.
+
+> Task :app:buildCMakeRelWithDebInfo[arm64-v8a]
+C/C++: ninja: Entering directory `C:\Users\hp\Desktop\����� �����\GrandUZ-New\launcher\app\.cxx\RelWithDebInfo\4k3b4v1z\arm64-v8a'
+C/C++: cmd.exe /C "cd . && C:\Users\hp\AppData\Local\Android\Sdk\ndk\26.2.11394342\toolchains\llvm\prebuilt\windows-x86_64\bin\clang++.exe --target=aarch64-none-linux-android26 --sysroot=C:/Users/hp/AppData/Local/Android/Sdk/ndk/26.2.11394342/toolchains/llvm/prebuilt/windows-x86_64/sysroot -fPIC -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -w -s -g -fvisibility=hidden -pthread -Wall -O3 -fexceptions -O2 -g -DNDEBUG  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384 -Wl,--gc-sections  -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384 -shared -Wl,-soname,libmultiplayer.so -o "C:\Users\hp\Desktop\����� �����\GrandUZ-New\launcher\app\build\intermediates\cxx\RelWithDebInfo\4k3b4v1z\obj\arm64-v8a\libmultiplayer.so" @CMakeFiles\multiplayer.rsp  && cd ."
+C/C++: clang++: error: no such file or directory: 'C:/Users/hp/Desktop/<CD><EE><E2><E0><FF> <EF><E0><EF><EA><E0>/GrandUZ-New/launcher/app/src/main/cpp/multiplayer/vendor/bass/libs/arm64-v8a/libbass.so'
+C/C++: ninja: build stopped: subcommand failed.
+
+> Task :app:buildCMakeRelWithDebInfo[arm64-v8a] FAILED
+
+> Task :app:configureCMakeRelWithDebInfo[armeabi-v7a]
+C/C++: CMake Warning (dev) in CMakeLists.txt:
+C/C++:   No project() command is present.  The top-level CMakeLists.txt file must
+C/C++:   contain a literal, direct call to the project() command.  Add a line of
+C/C++:   code such as
+C/C++:     project(ProjectName)
+C/C++:   near the top of the file, but after cmake_minimum_required().
+C/C++:   CMake is pretending there is a "project(Project)" command on the first
+C/C++:   line.
+C/C++: This warning is for project developers.  Use -Wno-dev to suppress it.
+
+> Task :app:buildCMakeRelWithDebInfo[armeabi-v7a]
+C/C++: ninja: Entering directory `C:\Users\hp\Desktop\����� �����\GrandUZ-New\launcher\app\.cxx\RelWithDebInfo\4k3b4v1z\armeabi-v7a'
+C/C++: cmd.exe /C "cd . && C:\Users\hp\AppData\Local\Android\Sdk\ndk\26.2.11394342\toolchains\llvm\prebuilt\windows-x86_64\bin\clang++.exe --target=armv7-none-linux-androideabi26 --sysroot=C:/Users/hp/AppData/Local/Android/Sdk/ndk/26.2.11394342/toolchains/llvm/prebuilt/windows-x86_64/sysroot -fPIC -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -w -s -g -fvisibility=hidden -pthread -Wall -O3 -fexceptions -O2 -g -DNDEBUG  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384 -Wl,--gc-sections  -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384 -shared -Wl,-soname,libmultiplayer.so -o "C:\Users\hp\Desktop\����� �����\GrandUZ-New\launcher\app\build\intermediates\cxx\RelWithDebInfo\4k3b4v1z\obj\armeabi-v7a\libmultiplayer.so" @CMakeFiles\multiplayer.rsp  && cd ."
+C/C++: clang++: error: no such file or directory: 'C:/Users/hp/Desktop/<CD><EE><E2><E0><FF> <EF><E0><EF><EA><E0>/GrandUZ-New/launcher/app/src/main/cpp/multiplayer/vendor/bass/libs/armeabi-v7a/libbass.so'
+C/C++: ninja: build stopped: subcommand failed.
+
+> Task :app:buildCMakeRelWithDebInfo[armeabi-v7a] FAILED
+> Task :app:mergeVer_releaseReleaseJniLibFolders
+> Task :app:generateVer_releaseReleaseBuildConfig
+> Task :app:javaPreCompileVer_releaseRelease
+> Task :app:checkVer_releaseReleaseDuplicateClasses
+> Task :app:generateVer_releaseReleaseResValues
+> Task :app:checkVer_releaseReleaseAarMetadata
+> Task :app:mapVer_releaseReleaseSourceSetPaths
+> Task :app:generateVer_releaseReleaseResources
+> Task :app:packageVer_releaseReleaseResources
+> Task :app:createVer_releaseReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksVer_releaseRelease
+> Task :app:mergeVer_releaseReleaseResources
+> Task :app:parseVer_releaseReleaseLocalResources
+
+> Task :app:processVer_releaseReleaseMainManifest FAILED
+C:\Users\hp\Desktop\Новая папка\GrandUZ-New\launcher\app\src\main\AndroidManifest.xml:52:9-43 Error:
+	Attribute application@icon value=(@mipmap/ic_launcher) from AndroidManifest.xml:52:9-43
+	is also present at [com.github.Triggertrap:SeekArc:v1.1] AndroidManifest.xml:36:9-45 value=(@drawable/ic_launcher).
+	Suggestion: add 'tools:replace="android:icon"' to <application> element at AndroidManifest.xml:47:5-99:19 to override.
+
+See https://developer.android.com/r/studio-ui/build/manifest-merger for more information about the manifest merger.
+
+
+> Task :app:mergeVer_releaseReleaseShaders
+> Task :app:mergeVer_releaseReleaseArtProfile
+> Task :app:compileVer_releaseReleaseShaders NO-SOURCE
+> Task :app:generateVer_releaseReleaseAssets UP-TO-DATE
+> Task :app:mergeVer_releaseReleaseAssets
+> Task :app:collectVer_releaseReleaseDependencies
+> Task :app:sdkVer_releaseReleaseDependencyData
+> Task :app:validateSigningVer_releaseRelease
+> Task :app:writeVer_releaseReleaseAppMetadata
+> Task :app:writeVer_releaseReleaseSigningConfigVersions
+> Task :app:desugarVer_releaseReleaseFileDependencies
+> Task :app:compressVer_releaseReleaseAssets
+> Task :app:mergeExtDexVer_releaseRelease
+
+[Incubating] Problems report is available at: file:///C:/Users/hp/Desktop/%D0%9D%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0/GrandUZ-New/launcher/build/reports/problems/problems-report.html
+
+FAILURE: Build completed with 3 failures.
+
+1: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':app:buildCMakeRelWithDebInfo[arm64-v8a]'.
+> com.android.ide.common.process.ProcessException: ninja: Entering directory `C:\Users\hp\Desktop\����� �����\GrandUZ-New\launcher\app\.cxx\RelWithDebInfo\4k3b4v1z\arm64-v8a'
+  [1/445] Building C object opus/CMakeFiles/opus.dir/celt/arm/arm_celt_map.c.o
+  [2/445] Building C object opus/CMakeFiles/opus.dir/silk/arm/arm_silk_map.c.o
+  [3/445] Building C object opus/CMakeFiles/opus.dir/silk/float/bwexpander_FLP.c.o
+  [4/445] Building C object opus/CMakeFiles/opus.dir/silk/float/autocorrelation_FLP.c.o
+  [5/445] Building C object opus/CMakeFiles/opus.dir/celt/arm/armcpu.c.o
+  [6/445] Building C object opus/CMakeFiles/opus.dir/silk/float/sort_FLP.c.o
+  [7/445] Building C object opus/CMakeFiles/opus.dir/src/opus.c.o
+  [8/445] Building C object opus/CMakeFiles/opus.dir/silk/float/burg_modified_FLP.c.o
+  [9/445] Building C object opus/CMakeFiles/opus.dir/silk/float/warped_autocorrelation_FLP.c.o
+  [10/445] Building C object opus/CMakeFiles/opus.dir/silk/float/inner_product_FLP.c.o
+  [11/445] Building C object opus/CMakeFiles/opus.dir/silk/float/k2a_FLP.c.o
+  [12/445] Building C object opus/CMakeFiles/opus.dir/silk/float/wrappers_FLP.c.o
+  [13/445] Building C object opus/CMakeFiles/opus.dir/silk/float/LPC_inv_pred_gain_FLP.c.o
+  [14/445] Building C object opus/CMakeFiles/opus.dir/silk/arm/biquad_alt_neon_intr.c.o
+  [15/445] Building C object opus/CMakeFiles/opus.dir/celt/arm/pitch_neon_intr.c.o
+  [16/445] Building C object opus/CMakeFiles/opus.dir/silk/arm/NSQ_neon.c.o
+  [17/445] Building C object opus/CMakeFiles/opus.dir/celt/arm/celt_neon_intr.c.o
+  [18/445] Building C object opus/CMakeFiles/opus.dir/silk/float/scale_vector_FLP.c.o
+  [19/445] Building C object opus/CMakeFiles/opus.dir/silk/float/schur_FLP.c.o
+  [20/445] Building C object opus/CMakeFiles/opus.dir/silk/float/energy_FLP.c.o
+  [21/445] Building C object opus/CMakeFiles/opus.dir/silk/arm/LPC_inv_pred_gain_neon_intr.c.o
+  [22/445] Building C object opus/CMakeFiles/opus.dir/silk/float/pitch_analysis_core_FLP.c.o
+  [23/445] Building C object opus/CMakeFiles/opus.dir/silk/float/scale_copy_vector_FLP.c.o
+  [24/445] Building C object opus/CMakeFiles/opus.dir/silk/arm/NSQ_del_dec_neon_intr.c.o
+  [25/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Animation/AnimBlendClumpData.cpp.o
+  [26/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Animation/AnimBlendSequence.cpp.o
+  [27/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Animation/AnimAssocDescriptions.cpp.o
+  [28/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Animation/AnimBlendAssociation.cpp.o
+  [29/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Animation/AnimBlendStaticAssociation.cpp.o
+  [30/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Animation/AnimBlendAssocGroup.cpp.o
+  [31/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Animation/AnimBlendNode.cpp.o
+  [32/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/CFileMgr.cpp.o
+  [33/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/COcclusion.cpp.o
+  [34/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Animation/AnimBlendHierarchy.cpp.o
+  [35/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/CRenderTarget.cpp.o
+  [36/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/COccluder.cpp.o
+  [37/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/CGPS.cpp.o
+  [38/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Animation/AnimManager.cpp.o
+  [39/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/EntryInfoList.cpp.o
+  [40/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/CompressedVector.cpp.o
+  [41/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/ColourSet.cpp.o
+  [42/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/List_c.cpp.o
+  [43/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/KeyGen.cpp.o
+  [44/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/CFPSFix.cpp.o
+  [45/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/audiostream.cpp.o
+  [46/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/CHandlingDefault.cpp.o
+  [47/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Cam.cpp.o
+  [48/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/CFirstPersonCamera.cpp.o
+  [49/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/EntryInfoNode.cpp.o
+  [50/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Camera.cpp.o
+  [51/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/Quaternion.cpp.o
+  [52/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/BoundingBox.cpp.o
+  [53/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/ColDisk.cpp.o
+  [54/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/Box.cpp.o
+  [55/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/ColBox.cpp.o
+  [56/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/ColLine.cpp.o
+  [57/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/ColPoint.cpp.o
+  [58/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/CdStreamInfo.cpp.o
+  [59/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/ColTriangle.cpp.o
+  [60/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/ColTrianglePlane.cpp.o
+  [61/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/PedIK.cpp.o
+  [62/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/ColModel.cpp.o
+  [63/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/ColSphere.cpp.o
+  [64/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/ColStore.cpp.o
+  [65/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/Sphere.cpp.o
+  [66/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/Collision.cpp.o
+  [67/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/CollisionData.cpp.o
+  [68/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Mobile/MobileSettings/MobileSettings.cpp.o
+  [69/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/MemoryMgr.cpp.o
+  [70/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/IplStore.cpp.o
+  [71/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Lines.cpp.o
+  [72/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Models/ModelInfo.cpp.o
+  [73/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Mobile/MobileMenu/MobileMenu.cpp.o
+  [74/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Models/BaseModelInfo.cpp.o
+  [75/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Models/VehicleModelInfo.cpp.o
+  [76/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/PedIntelligence.cpp.o
+  [77/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Models/ClumpModelInfo.cpp.o
+  [78/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Pipelines/CustomBuilding/CustomBuildingRenderer.cpp.o
+  [79/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Models/AtomicModelInfo.cpp.o
+  [80/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/PtrList.cpp.o
+  [81/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Pickup.cpp.o
+  [82/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Pipelines/CustomBuilding/CustomBuildingDNPipeline.cpp.o
+  [83/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Pickups.cpp.o
+  [84/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/MatrixLink.cpp.o
+  [85/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/RQVector.cpp.o
+  [86/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/MatrixLinkList.cpp.o
+  [87/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/PtrListDoubleLink.cpp.o
+  [88/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/Pool.cpp.o
+  [89/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/PtrListSingleLink.cpp.o
+  [90/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/Matrix.cpp.o
+  [91/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/PtrNodeSingleLink.cpp.o
+  [92/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/Vector.cpp.o
+  [93/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/Rect.cpp.o
+  [94/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/PtrNodeDoubleLink.cpp.o
+  [95/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/Vector2D.cpp.o
+  [96/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Coronas.cpp.o
+  [97/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/Quaternion.cpp.o
+  [98/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/ES2VertexBuffer.cpp.o
+  [99/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Entity/CPhysical.cpp.o
+  [100/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/CrossHair.cpp.o
+  [101/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Entity/Object.cpp.o
+  [102/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Entity/CPedGTA.cpp.o
+  [103/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Entity/Building.cpp.o
+  [104/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Entity/CEntityGTA.cpp.o
+  [105/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Entity/Placeable.cpp.o
+  [106/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Entity/PlayerPedGta.cpp.o
+  [107/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Events/EventHandler.cpp.o
+  [108/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Entity/Dummy.cpp.o
+  [109/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Entity/CVehicleGTA.cpp.o
+  [110/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Events/EventGroup.cpp.o
+  [111/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/FileLoader.cpp.o
+  [112/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/General.cpp.o
+  [113/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Events/EventHandlerHistory.cpp.o
+  [114/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Tasks/TaskTypes/TaskSimpleAnim.cpp.o
+  [115/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Tasks/TaskTypes/TaskSimpleRunNamedAnim.cpp.o
+  [116/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Tasks/TaskTypes/TaskSimpleSlideToCoord.cpp.o
+  [117/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Events/Event.cpp.o
+  [118/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Textures/TextureDatabase.cpp.o
+  [119/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RGB.cpp.o
+  [120/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Textures/TextureDatabaseEntry.cpp.o
+  [121/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/RwHelper.cpp.o
+  [122/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Textures/TextureListing.cpp.o
+  [123/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/TimeCycle.cpp.o
+  [124/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/PlayerPedData.cpp.o
+  [125/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Textures/TextureListingContainer.cpp.o
+  [126/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Textures/TextureDatabaseRuntime.cpp.o
+  [127/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Pipelines/RxPipeline.cpp.o
+  [128/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Pipelines/CustomCar/CustomCarEnvMapPipeline.cpp.o
+  [129/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Plugins/RpAnimBlendPlugin/RpAnimBlend.cpp.o
+  [130/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Plugins/NodeNamePlugin/NodeName.cpp.o
+  [131/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Timer.cpp.o
+  [132/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/RenderWare.cpp.o
+  [133/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RQ_Commands.cpp.o
+  [134/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/rpskin.cpp.o
+  [135/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/rphanim.cpp.o
+  [136/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Pools.cpp.o
+  [137/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/pipe/p2define.cpp.o
+  [138/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/pipe/p2core.cpp.o
+  [139/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RealTimeShadow.cpp.o
+  [140/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/rpworld.cpp.o
+  [141/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/rtquat.cpp.o
+  [142/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/rwplcore.cpp.o
+  [143/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RealTimeShadowManager.cpp.o
+  [144/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/rwcore.cpp.o
+  [145/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Scene.cpp.o
+  [146/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RegisteredCorona.cpp.o
+  [147/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/ShadowCamera.cpp.o
+  [148/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/rtanim.cpp.o
+  [149/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Tasks/TaskTimer.cpp.o
+  [150/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Tasks/TaskSimple.cpp.o
+  [151/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/References.cpp.o
+  [152/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Renderer.cpp.o
+  [153/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Tasks/TaskComplex.cpp.o
+  [154/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Tasks/Task.cpp.o
+  [155/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/SimpleTransform.cpp.o
+  [156/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/StreamingInfo.cpp.o
+  [157/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Tasks/TaskTypes/TaskComplexEnterCar.cpp.o
+  [158/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Tasks/TaskTypes/TaskComplexEnterCarAsDriver.cpp.o
+  [159/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Widgets/AdjustableButton.cpp.o
+  [160/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Shadows.cpp.o
+  [161/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Tasks/TaskManager.cpp.o
+  [162/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Streaming.cpp.o
+  [163/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Widgets/WidgetRegion.cpp.o
+  [164/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Widgets/WidgetRegionLook.cpp.o
+  [165/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Widgets/WidgetButton.cpp.o
+  [166/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Widgets/TouchInterface.cpp.o
+  [167/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/VisibilityPlugins.cpp.o
+  [168/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/TxdStore.cpp.o
+  [169/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Widgets/AdjustableHUD.cpp.o
+  [170/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Widgets/WidgetRadar.cpp.o
+  [171/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/font.cpp.o
+  [172/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Widgets/WidgetGta.cpp.o
+  [173/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/aimstuff.cpp.o
+  [174/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/World_Helper.cpp.o
+  [175/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/multitouch.cpp.o
+  [176/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/events.cpp.o
+  [177/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/actor.cpp.o
+  [178/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/materialtextgenerator.cpp.o
+  [179/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/World.cpp.o
+  [180/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/radarcolors.cpp.o
+  [181/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game_sa/CTextureDatabaseRuntime.cpp.o
+  [182/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/opengl.cpp.o
+  [183/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/patches.cpp.o
+  [184/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/object.cpp.o
+  [185/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/game.cpp.o
+  [186/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/hooks.cpp.o
+  [187/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/rgba.cpp.o
+  [188/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/snapshothelper.cpp.o
+  [189/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/pad.cpp.o
+  [190/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/sprite2d.cpp.o
+  [191/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/scripting.cpp.o
+  [192/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/imguirenderer.cpp.o
+  [193/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/playerped.cpp.o
+  [194/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/textdraw.cpp.o
+  [195/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/vehicle.cpp.o
+  [196/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/imguiwrapper.cpp.o
+  [197/445] Building C object opus/CMakeFiles/opus.dir/src/opus_multistream.c.o
+  [198/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/dialogs/content.cpp.o
+  [199/445] Building C object opus/CMakeFiles/opus.dir/src/opus_decoder.c.o
+  [200/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/util.cpp.o
+  [201/445] Building C object opus/CMakeFiles/opus.dir/src/opus_multistream_decoder.c.o
+  [202/445] Building C object opus/CMakeFiles/opus.dir/src/repacketizer.c.o
+  [203/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/dialogs/inputwidget.cpp.o
+  [204/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/chat.cpp.o
+  [205/445] Building C object opus/CMakeFiles/opus.dir/src/mapping_matrix.c.o
+  [206/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/gui.cpp.o
+  [207/445] Building C object opus/CMakeFiles/opus.dir/src/opus_projection_encoder.c.o
+  [208/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/dialogs/dialog.cpp.o
+  [209/445] Building C object opus/CMakeFiles/opus.dir/src/opus_projection_decoder.c.o
+  [210/445] Building C object opus/CMakeFiles/opus.dir/src/mlp_data.c.o
+  [211/445] Building C object opus/CMakeFiles/opus.dir/src/mlp.c.o
+  [212/445] Building C object opus/CMakeFiles/opus.dir/silk/decode_frame.c.o
+  [213/445] Building C object opus/CMakeFiles/opus.dir/silk/code_signs.c.o
+  [214/445] Building C object opus/CMakeFiles/opus.dir/src/opus_encoder.c.o
+  [215/445] Building C object opus/CMakeFiles/opus.dir/src/opus_multistream_encoder.c.o
+  [216/445] Building C object opus/CMakeFiles/opus.dir/silk/init_decoder.c.o
+  [217/445] Building C object opus/CMakeFiles/opus.dir/silk/CNG.c.o
+  [218/445] Building C object opus/CMakeFiles/opus.dir/silk/decoder_set_fs.c.o
+  [219/445] Building C object opus/CMakeFiles/opus.dir/silk/decode_parameters.c.o
+  [220/445] Building C object opus/CMakeFiles/opus.dir/silk/decode_core.c.o
+  [221/445] Building C object opus/CMakeFiles/opus.dir/silk/decode_pulses.c.o
+  [222/445] Building C object opus/CMakeFiles/opus.dir/silk/LP_variable_cutoff.c.o
+  [223/445] Building C object opus/CMakeFiles/opus.dir/silk/decode_indices.c.o
+  [224/445] Building C object opus/CMakeFiles/opus.dir/src/analysis.c.o
+  [225/445] Building C object opus/CMakeFiles/opus.dir/silk/enc_API.c.o
+  [226/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/dialogs/msgbox.cpp.o
+  [227/445] Building C object opus/CMakeFiles/opus.dir/silk/dec_API.c.o
+  [228/445] Building C object opus/CMakeFiles/opus.dir/silk/interpolate.c.o
+  [229/445] Building C object opus/CMakeFiles/opus.dir/silk/encode_indices.c.o
+  [230/445] Building C object opus/CMakeFiles/opus.dir/silk/gain_quant.c.o
+  [231/445] Building C object opus/CMakeFiles/opus.dir/silk/tables_pulses_per_block.c.o
+  [232/445] Building C object opus/CMakeFiles/opus.dir/silk/encode_pulses.c.o
+  [233/445] Building C object opus/CMakeFiles/opus.dir/silk/shell_coder.c.o
+  [234/445] Building C object opus/CMakeFiles/opus.dir/silk/NLSF_decode.c.o
+  [235/445] Building C object opus/CMakeFiles/opus.dir/silk/tables_gain.c.o
+  [236/445] Building C object opus/CMakeFiles/opus.dir/silk/tables_LTP.c.o
+  [237/445] Building C object opus/CMakeFiles/opus.dir/silk/tables_NLSF_CB_NB_MB.c.o
+  [238/445] Building C object opus/CMakeFiles/opus.dir/silk/tables_NLSF_CB_WB.c.o
+  [239/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/playertablist.cpp.o
+  [240/445] Building C object opus/CMakeFiles/opus.dir/silk/tables_other.c.o
+  [241/445] Building C object opus/CMakeFiles/opus.dir/silk/tables_pitch_lag.c.o
+  [242/445] Building C object opus/CMakeFiles/opus.dir/silk/NSQ.c.o
+  [243/445] Building C object opus/CMakeFiles/opus.dir/silk/HP_variable_cutoff.c.o
+  [244/445] Building C object opus/CMakeFiles/opus.dir/silk/VQ_WMat_EC.c.o
+  [245/445] Building C object opus/CMakeFiles/opus.dir/silk/PLC.c.o
+  [246/445] Building C object opus/CMakeFiles/opus.dir/silk/quant_LTP_gains.c.o
+  [247/445] Building C object opus/CMakeFiles/opus.dir/silk/NSQ_del_dec.c.o
+  [248/445] Building C object opus/CMakeFiles/opus.dir/silk/NLSF_unpack.c.o
+  [249/445] Building C object opus/CMakeFiles/opus.dir/silk/process_NLSFs.c.o
+  [250/445] Building C object opus/CMakeFiles/opus.dir/silk/control_audio_bandwidth.c.o
+  [251/445] Building C object opus/CMakeFiles/opus.dir/silk/NLSF_VQ.c.o
+  [252/445] Building C object opus/CMakeFiles/opus.dir/silk/VAD.c.o
+  [253/445] Building C object opus/CMakeFiles/opus.dir/silk/NLSF_del_dec_quant.c.o
+  [254/445] Building C object opus/CMakeFiles/opus.dir/silk/stereo_MS_to_LR.c.o
+  [255/445] Building C object opus/CMakeFiles/opus.dir/silk/NLSF_encode.c.o
+  [256/445] Building C object opus/CMakeFiles/opus.dir/silk/init_encoder.c.o
+  [257/445] Building C object opus/CMakeFiles/opus.dir/silk/check_control_input.c.o
+  [258/445] Building C object opus/CMakeFiles/opus.dir/silk/stereo_LR_to_MS.c.o
+  [259/445] Building C object opus/CMakeFiles/opus.dir/silk/control_SNR.c.o
+  [260/445] Building C object opus/CMakeFiles/opus.dir/silk/bwexpander_32.c.o
+  [261/445] Building C object opus/CMakeFiles/opus.dir/silk/bwexpander.c.o
+  [262/445] Building C object opus/CMakeFiles/opus.dir/silk/ana_filt_bank_1.c.o
+  [263/445] Building C object opus/CMakeFiles/opus.dir/silk/biquad_alt.c.o
+  [264/445] Building C object opus/CMakeFiles/opus.dir/silk/debug.c.o
+  [265/445] Building C object opus/CMakeFiles/opus.dir/silk/decode_pitch.c.o
+  [266/445] Building C object opus/CMakeFiles/opus.dir/silk/control_codec.c.o
+  [267/445] Building C object opus/CMakeFiles/opus.dir/silk/table_LSF_cos.c.o
+  [268/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/dialogs/listwidget.cpp.o
+  [269/445] Building C object opus/CMakeFiles/opus.dir/silk/lin2log.c.o
+  [270/445] Building C object opus/CMakeFiles/opus.dir/silk/LPC_inv_pred_gain.c.o
+  [271/445] Building C object opus/CMakeFiles/opus.dir/silk/NLSF_VQ_weights_laroia.c.o
+  [272/445] Building C object opus/CMakeFiles/opus.dir/silk/pitch_est_tables.c.o
+  [273/445] Building C object opus/CMakeFiles/opus.dir/silk/log2lin.c.o
+  [274/445] Building C object opus/CMakeFiles/opus.dir/silk/LPC_analysis_filter.c.o
+  [275/445] Building C object opus/CMakeFiles/opus.dir/silk/A2NLSF.c.o
+  [276/445] Building C object opus/CMakeFiles/opus.dir/silk/NLSF_stabilize.c.o
+  [277/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/dialogs/tablistwidget.cpp.o
+  [278/445] Building C object opus/CMakeFiles/opus.dir/silk/resampler.c.o
+  [279/445] Building C object opus/CMakeFiles/opus.dir/silk/inner_prod_aligned.c.o
+  [280/445] Building C object opus/CMakeFiles/opus.dir/silk/NLSF2A.c.o
+  [281/445] Building C object opus/CMakeFiles/opus.dir/silk/resampler_private_up2_HQ.c.o
+  [282/445] Building C object opus/CMakeFiles/opus.dir/silk/resampler_private_AR2.c.o
+  [283/445] Building C object opus/CMakeFiles/opus.dir/silk/resampler_down2.c.o
+  [284/445] Building C object opus/CMakeFiles/opus.dir/silk/resampler_down2_3.c.o
+  [285/445] Building C object opus/CMakeFiles/opus.dir/silk/resampler_private_IIR_FIR.c.o
+  [286/445] Building C object opus/CMakeFiles/opus.dir/silk/resampler_rom.c.o
+  [287/445] Building C object opus/CMakeFiles/opus.dir/silk/resampler_private_down_FIR.c.o
+  [288/445] Building C object opus/CMakeFiles/opus.dir/silk/sigm_Q15.c.o
+  [289/445] Building C object opus/CMakeFiles/opus.dir/silk/sum_sqr_shift.c.o
+  [290/445] Building C object opus/CMakeFiles/opus.dir/silk/stereo_encode_pred.c.o
+  [291/445] Building C object opus/CMakeFiles/opus.dir/silk/stereo_decode_pred.c.o
+  [292/445] Building C object opus/CMakeFiles/opus.dir/silk/sort.c.o
+  [293/445] Building C object opus/CMakeFiles/opus.dir/celt/entcode.c.o
+  [294/445] Building C object opus/CMakeFiles/opus.dir/celt/entdec.c.o
+  [295/445] Building C object opus/CMakeFiles/opus.dir/celt/cwrs.c.o
+  [296/445] Building C object opus/CMakeFiles/opus.dir/celt/entenc.c.o
+  [297/445] Building C object opus/CMakeFiles/opus.dir/silk/stereo_find_predictor.c.o
+  [298/445] Building C object opus/CMakeFiles/opus.dir/celt/celt.c.o
+  [299/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/buttonpanel.cpp.o
+  [300/445] Building C object opus/CMakeFiles/opus.dir/silk/stereo_quant_pred.c.o
+  [301/445] Building C object opus/CMakeFiles/opus.dir/silk/float/apply_sine_window_FLP.c.o
+  [302/445] Building C object opus/CMakeFiles/opus.dir/silk/LPC_fit.c.o
+  [303/445] Building C object opus/CMakeFiles/opus.dir/silk/float/corrMatrix_FLP.c.o
+  [304/445] Building C object opus/CMakeFiles/opus.dir/silk/float/find_LTP_FLP.c.o
+  [305/445] Building C object opus/CMakeFiles/opus.dir/silk/float/find_pitch_lags_FLP.c.o
+  [306/445] Building C object opus/CMakeFiles/opus.dir/silk/float/find_pred_coefs_FLP.c.o
+  [307/445] Building C object opus/CMakeFiles/opus.dir/silk/float/encode_frame_FLP.c.o
+  [308/445] Building C object opus/CMakeFiles/opus.dir/silk/float/find_LPC_FLP.c.o
+  [309/445] Building C object opus/CMakeFiles/opus.dir/silk/float/LPC_analysis_filter_FLP.c.o
+  [310/445] Building C object opus/CMakeFiles/opus.dir/silk/float/regularize_correlations_FLP.c.o
+  [311/445] Building C object opus/CMakeFiles/opus.dir/silk/float/residual_energy_FLP.c.o
+  [312/445] Building C object opus/CMakeFiles/opus.dir/silk/float/LTP_analysis_filter_FLP.c.o
+  [313/445] Building C object opus/CMakeFiles/opus.dir/silk/float/process_gains_FLP.c.o
+  [314/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/keyboard.cpp.o
+  [315/445] Building C object opus/CMakeFiles/opus.dir/celt/vq.c.o
+  [316/445] Building C object opus/CMakeFiles/opus.dir/celt/rate.c.o
+  [317/445] Building C object opus/CMakeFiles/opus.dir/silk/float/LTP_scale_ctrl_FLP.c.o
+  [318/445] Building C object opus/CMakeFiles/opus.dir/celt/mathops.c.o
+  [319/445] Building C object opus/CMakeFiles/opus.dir/celt/laplace.c.o
+  [320/445] Building C object opus/CMakeFiles/opus.dir/celt/modes.c.o
+  [321/445] Building C object opus/CMakeFiles/opus.dir/celt/mdct.c.o
+  [322/445] Building C object opus/CMakeFiles/opus.dir/silk/float/noise_shape_analysis_FLP.c.o
+  [323/445] Building C object opus/CMakeFiles/opus.dir/celt/kiss_fft.c.o
+  [324/445] Building C object opus/CMakeFiles/opus.dir/celt/celt_decoder.c.o
+  [325/445] Building C object opus/CMakeFiles/opus.dir/celt/quant_bands.c.o
+  [326/445] Building C object opus/CMakeFiles/opus.dir/celt/pitch.c.o
+  [327/445] Building C object opus/CMakeFiles/opus.dir/celt/celt_lpc.c.o
+  [328/445] Building C object opus/CMakeFiles/opus.dir/celt/bands.c.o
+  [329/445] Building C object opus/CMakeFiles/opus.dir/celt/celt_encoder.c.o
+  [330/445] Linking C static library opus\libopus.a
+  [331/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/uisettings.cpp.o
+  [332/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/widgets/label.cpp.o
+  [333/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/widgets/button.cpp.o
+  [334/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/splashscreen.cpp.o
+  [335/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/widgets/editbox.cpp.o
+  [336/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/widgets/progressbar.cpp.o
+  [337/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/widgets/layout.cpp.o
+  [338/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/widgets/listbox.cpp.o
+  [339/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/log.cpp.o
+  [340/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/widget.cpp.o
+  [341/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/widgets/image.cpp.o
+  [342/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/java/jniutil.cpp.o
+  [343/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/spawn.cpp.o
+  [344/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/java/editobject.cpp.o
+  [345/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/widgets/scrollpanel.cpp.o
+  [346/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/menupool.cpp.o
+  [347/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/gangzonepool.cpp.o
+  [348/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/actorpool.cpp.o
+  [349/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/pickuppool.cpp.o
+  [350/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/main.cpp.o
+  [351/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/objectpool.cpp.o
+  [352/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/remoteplayer.cpp.o
+  [353/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/playerbubblepool.cpp.o
+  [354/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/playerpool.cpp.o
+  [355/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/nv_event.cpp.o
+  [356/445] Building C object multiplayer/CMakeFiles/multiplayer.dir/vendor/SimpleIni/ConvertUTF.c.o
+  [357/445] Building C object multiplayer/CMakeFiles/multiplayer.dir/vendor/inih/ini.c.o
+  [358/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/localplayer.cpp.o
+  [359/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/netrpc.cpp.o
+  [360/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/netgame.cpp.o
+  [361/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/CheckSum.cpp.o
+  [362/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/BitStream_NoTemplate.cpp.o
+  [363/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/quaternion/quaternion.cpp.o
+  [364/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/AsynchronousFileIO.cpp.o
+  [365/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/vehiclepool.cpp.o
+  [366/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/BitStream.cpp.o
+  [367/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/armhook/patch.cpp.o
+  [368/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/DataBlockEncryptor.cpp.o
+  [369/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/util/CUtil.cpp.o
+  [370/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/DS_ByteQueue.cpp.o
+  [371/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/DS_HuffmanEncodingTree.cpp.o
+  [372/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/CommandParserInterface.cpp.o
+  [373/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/GetTime.cpp.o
+  [374/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/EncodeClassName.cpp.o
+  [375/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/encoding/encoding.cpp.o
+  [376/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/ExtendedOverlappedPool.cpp.o
+  [377/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/InternalPacketPool.cpp.o
+  [378/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/DataCompressor.cpp.o
+  [379/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/textdrawpool.cpp.o
+  [380/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/FileOperations.cpp.o
+  [381/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/PluginInterface.cpp.o
+  [382/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/textlabelpool.cpp.o
+  [383/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/NetworkTypes.cpp.o
+  [384/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/LogCommandParser.cpp.o
+  [385/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/RPCMap.cpp.o
+  [386/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/LinuxStrings.cpp.o
+  [387/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/scriptrpc.cpp.o
+  [388/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/inih/cpp/INIReader.cpp.o
+  [389/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/RakNetCommandParser.cpp.o
+  [390/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/RakNetStatistics.cpp.o
+  [391/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/DS_Table.cpp.o
+  [392/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/settings.cpp.o
+  [393/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/SAMP/SAMPRPC.cpp.o
+  [394/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/RakSleep.cpp.o
+  [395/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/RakNetworkFactory.cpp.o
+  [396/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/playertags.cpp.o
+  [397/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/Rand.cpp.o
+  [398/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/SystemDatabaseClient.cpp.o
+  [399/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/SimpleMutex.cpp.o
+  [400/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/SHA1.cpp.o
+  [401/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/StringTable.cpp.o
+  [402/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/StringCompressor.cpp.o
+  [403/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/SystemDatabaseServer.cpp.o
+  [404/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/SystemAddressList.cpp.o
+  [405/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/TCPInterface.cpp.o
+  [406/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/TableSerializer.cpp.o
+  [407/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/TelnetTransport.cpp.o
+  [408/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/_findfirst.cpp.o
+  [409/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/rakserver.cpp.o
+  [410/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/rijndael.cpp.o
+  [411/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/imgui/imgui_widgets.cpp.o
+  [412/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/imgui/imgui_draw.cpp.o
+  [413/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/SAMP/samp_netencr.cpp.o
+  [414/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/SAMP/samp_auth.cpp.o
+  [415/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/RakClient.cpp.o
+  [416/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/SocketLayer.cpp.o
+  [417/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/Channel.cpp.o
+  [418/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/imgui/imgui.cpp.o
+  [419/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/ReliabilityLayer.cpp.o
+  [420/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/ControlPacket.cpp.o
+  [421/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/Effect.cpp.o
+  [422/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/MicroIcon.cpp.o
+  [423/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/PluginConfig.cpp.o
+  [424/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/GlobalStream.cpp.o
+  [425/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/RakPeer.cpp.o
+  [426/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/Parameter.cpp.o
+  [427/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/LocalStream.cpp.o
+  [428/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/Playback.cpp.o
+  [429/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/Record.cpp.o
+  [430/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/VoicePacket.cpp.o
+  [431/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/SetController.cpp.o
+  [432/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/SlideController.cpp.o
+  [433/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/Network.cpp.o
+  [434/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/StreamInfo.cpp.o
+  [435/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/SpeakerList.cpp.o
+  [436/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/include/util/Render.cpp.o
+  [437/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/StreamAtPoint.cpp.o
+  [438/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/StreamAtObject.cpp.o
+  [439/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/Plugin.cpp.o
+  [440/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/Stream.cpp.o
+  [441/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/StreamAtVehicle.cpp.o
+  [442/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/include/util/Samp.cpp.o
+  [443/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/include/util/Timer.cpp.o
+  [444/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/StreamAtPlayer.cpp.o
+  [445/445] Linking CXX shared library "C:\Users\hp\Desktop\����� �����\GrandUZ-New\launcher\app\build\intermediates\cxx\RelWithDebInfo\4k3b4v1z\obj\arm64-v8a\libmultiplayer.so"
+  FAILED: C:/Users/hp/Desktop/����� �����/GrandUZ-New/launcher/app/build/intermediates/cxx/RelWithDebInfo/4k3b4v1z/obj/arm64-v8a/libmultiplayer.so 
+  cmd.exe /C "cd . && C:\Users\hp\AppData\Local\Android\Sdk\ndk\26.2.11394342\toolchains\llvm\prebuilt\windows-x86_64\bin\clang++.exe --target=aarch64-none-linux-android26 --sysroot=C:/Users/hp/AppData/Local/Android/Sdk/ndk/26.2.11394342/toolchains/llvm/prebuilt/windows-x86_64/sysroot -fPIC -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -w -s -g -fvisibility=hidden -pthread -Wall -O3 -fexceptions -O2 -g -DNDEBUG  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384 -Wl,--gc-sections  -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384 -shared -Wl,-soname,libmultiplayer.so -o "C:\Users\hp\Desktop\����� �����\GrandUZ-New\launcher\app\build\intermediates\cxx\RelWithDebInfo\4k3b4v1z\obj\arm64-v8a\libmultiplayer.so" @CMakeFiles\multiplayer.rsp  && cd ."
+  clang++: error: no such file or directory: 'C:/Users/hp/Desktop/<CD><EE><E2><E0><FF> <EF><E0><EF><EA><E0>/GrandUZ-New/launcher/app/src/main/cpp/multiplayer/vendor/bass/libs/arm64-v8a/libbass.so'
+
+  ninja: build stopped: subcommand failed.
+  
+  C++ build system [build] failed while executing:
+      @echo off
+      "C:\\Users\\hp\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+        -C ^
+        "C:\\Users\\hp\\Desktop\\Новая папка\\GrandUZ-New\\launcher\\app\\.cxx\\RelWithDebInfo\\4k3b4v1z\\arm64-v8a" ^
+        multiplayer
+    from C:\Users\hp\Desktop\Новая папка\GrandUZ-New\launcher\app
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+2: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':app:buildCMakeRelWithDebInfo[armeabi-v7a]'.
+> com.android.ide.common.process.ProcessException: ninja: Entering directory `C:\Users\hp\Desktop\����� �����\GrandUZ-New\launcher\app\.cxx\RelWithDebInfo\4k3b4v1z\armeabi-v7a'
+  [1/445] Building C object opus/CMakeFiles/opus.dir/silk/float/bwexpander_FLP.c.o
+  [2/445] Building C object opus/CMakeFiles/opus.dir/silk/float/autocorrelation_FLP.c.o
+  [3/445] Building C object opus/CMakeFiles/opus.dir/silk/float/inner_product_FLP.c.o
+  [4/445] Building C object opus/CMakeFiles/opus.dir/silk/float/energy_FLP.c.o
+  [5/445] Building C object opus/CMakeFiles/opus.dir/silk/float/k2a_FLP.c.o
+  [6/445] Building C object opus/CMakeFiles/opus.dir/silk/float/scale_vector_FLP.c.o
+  [7/445] Building C object opus/CMakeFiles/opus.dir/celt/arm/arm_celt_map.c.o
+  [8/445] Building C object opus/CMakeFiles/opus.dir/silk/float/LPC_inv_pred_gain_FLP.c.o
+  [9/445] Building C object opus/CMakeFiles/opus.dir/silk/float/warped_autocorrelation_FLP.c.o
+  [10/445] Building C object opus/CMakeFiles/opus.dir/silk/float/schur_FLP.c.o
+  [11/445] Building C object opus/CMakeFiles/opus.dir/src/opus.c.o
+  [12/445] Building C object opus/CMakeFiles/opus.dir/silk/float/wrappers_FLP.c.o
+  [13/445] Building C object opus/CMakeFiles/opus.dir/silk/float/burg_modified_FLP.c.o
+  [14/445] Building C object opus/CMakeFiles/opus.dir/silk/float/scale_copy_vector_FLP.c.o
+  [15/445] Building C object opus/CMakeFiles/opus.dir/celt/arm/armcpu.c.o
+  [16/445] Building C object opus/CMakeFiles/opus.dir/silk/float/sort_FLP.c.o
+  [17/445] Building C object opus/CMakeFiles/opus.dir/silk/float/pitch_analysis_core_FLP.c.o
+  [18/445] Building C object opus/CMakeFiles/opus.dir/silk/arm/arm_silk_map.c.o
+  [19/445] Building C object opus/CMakeFiles/opus.dir/celt/arm/pitch_neon_intr.c.o
+  [20/445] Building C object opus/CMakeFiles/opus.dir/silk/arm/biquad_alt_neon_intr.c.o
+  [21/445] Building C object opus/CMakeFiles/opus.dir/silk/arm/NSQ_neon.c.o
+  [22/445] Building C object opus/CMakeFiles/opus.dir/celt/arm/celt_neon_intr.c.o
+  [23/445] Building C object opus/CMakeFiles/opus.dir/silk/arm/LPC_inv_pred_gain_neon_intr.c.o
+  [24/445] Building C object opus/CMakeFiles/opus.dir/silk/arm/NSQ_del_dec_neon_intr.c.o
+  [25/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Animation/AnimBlendClumpData.cpp.o
+  [26/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Animation/AnimAssocDescriptions.cpp.o
+  [27/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Animation/AnimBlendAssociation.cpp.o
+  [28/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Animation/AnimBlendSequence.cpp.o
+  [29/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Animation/AnimBlendStaticAssociation.cpp.o
+  [30/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Animation/AnimBlendAssocGroup.cpp.o
+  [31/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Animation/AnimBlendHierarchy.cpp.o
+  [32/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Animation/AnimBlendNode.cpp.o
+  [33/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/CFileMgr.cpp.o
+  [34/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/COccluder.cpp.o
+  [35/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/CRenderTarget.cpp.o
+  [36/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/CGPS.cpp.o
+  [37/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Animation/AnimManager.cpp.o
+  [38/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/ColourSet.cpp.o
+  [39/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/EntryInfoList.cpp.o
+  [40/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/CompressedVector.cpp.o
+  [41/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/CHandlingDefault.cpp.o
+  [42/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/COcclusion.cpp.o
+  [43/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/List_c.cpp.o
+  [44/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/KeyGen.cpp.o
+  [45/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/CFPSFix.cpp.o
+  [46/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/CFirstPersonCamera.cpp.o
+  [47/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/audiostream.cpp.o
+  [48/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Cam.cpp.o
+  [49/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/EntryInfoNode.cpp.o
+  [50/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/Box.cpp.o
+  [51/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/Quaternion.cpp.o
+  [52/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/ColLine.cpp.o
+  [53/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/ColBox.cpp.o
+  [54/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/ColDisk.cpp.o
+  [55/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/ColPoint.cpp.o
+  [56/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/BoundingBox.cpp.o
+  [57/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/CdStreamInfo.cpp.o
+  [58/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/ColTrianglePlane.cpp.o
+  [59/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Camera.cpp.o
+  [60/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/ColTriangle.cpp.o
+  [61/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/ColModel.cpp.o
+  [62/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/Sphere.cpp.o
+  [63/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/ColStore.cpp.o
+  [64/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/PedIK.cpp.o
+  [65/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/ColSphere.cpp.o
+  [66/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/Collision.cpp.o
+  [67/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Collision/CollisionData.cpp.o
+  [68/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Lines.cpp.o
+  [69/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/MemoryMgr.cpp.o
+  [70/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Mobile/MobileSettings/MobileSettings.cpp.o
+  [71/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/IplStore.cpp.o
+  [72/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Models/AtomicModelInfo.cpp.o
+  [73/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Mobile/MobileMenu/MobileMenu.cpp.o
+  [74/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Models/BaseModelInfo.cpp.o
+  [75/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Models/ModelInfo.cpp.o
+  [76/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Models/ClumpModelInfo.cpp.o
+  [77/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Models/VehicleModelInfo.cpp.o
+  [78/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Pipelines/CustomBuilding/CustomBuildingDNPipeline.cpp.o
+  [79/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Pipelines/CustomBuilding/CustomBuildingRenderer.cpp.o
+  [80/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Pickups.cpp.o
+  [81/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Pickup.cpp.o
+  [82/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/PtrList.cpp.o
+  [83/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/PedIntelligence.cpp.o
+  [84/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/RQVector.cpp.o
+  [85/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/Pool.cpp.o
+  [86/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/PtrListSingleLink.cpp.o
+  [87/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/Matrix.cpp.o
+  [88/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/MatrixLink.cpp.o
+  [89/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/PtrListDoubleLink.cpp.o
+  [90/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/MatrixLinkList.cpp.o
+  [91/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/PtrNodeSingleLink.cpp.o
+  [92/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/Rect.cpp.o
+  [93/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/Vector2D.cpp.o
+  [94/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/PtrNodeDoubleLink.cpp.o
+  [95/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/Quaternion.cpp.o
+  [96/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Core/Vector.cpp.o
+  [97/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/ES2VertexBuffer.cpp.o
+  [98/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/CrossHair.cpp.o
+  [99/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Coronas.cpp.o
+  [100/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Entity/CPhysical.cpp.o
+  [101/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Entity/Building.cpp.o
+  [102/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Entity/Dummy.cpp.o
+  [103/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Entity/Object.cpp.o
+  [104/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Entity/CPedGTA.cpp.o
+  [105/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Entity/CEntityGTA.cpp.o
+  [106/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Entity/CVehicleGTA.cpp.o
+  [107/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Events/EventGroup.cpp.o
+  [108/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Events/EventHandler.cpp.o
+  [109/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RGB.cpp.o
+  [110/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Entity/PlayerPedGta.cpp.o
+  [111/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Entity/Placeable.cpp.o
+  [112/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Events/EventHandlerHistory.cpp.o
+  [113/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/RwHelper.cpp.o
+  [114/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/FileLoader.cpp.o
+  [115/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/PlayerPedData.cpp.o
+  [116/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Events/Event.cpp.o
+  [117/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/General.cpp.o
+  [118/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Pipelines/CustomCar/CustomCarEnvMapPipeline.cpp.o
+  [119/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Pipelines/RxPipeline.cpp.o
+  [120/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Plugins/RpAnimBlendPlugin/RpAnimBlend.cpp.o
+  [121/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Plugins/NodeNamePlugin/NodeName.cpp.o
+  [122/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RQ_Commands.cpp.o
+  [123/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/RenderWare.cpp.o
+  [124/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Pools.cpp.o
+  [125/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/pipe/p2define.cpp.o
+  [126/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RealTimeShadow.cpp.o
+  [127/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/rphanim.cpp.o
+  [128/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/rpskin.cpp.o
+  [129/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/rpworld.cpp.o
+  [130/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/pipe/p2core.cpp.o
+  [131/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/rtanim.cpp.o
+  [132/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/rtquat.cpp.o
+  [133/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RegisteredCorona.cpp.o
+  [134/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/rwcore.cpp.o
+  [135/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RW/rwplcore.cpp.o
+  [136/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/RealTimeShadowManager.cpp.o
+  [137/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Scene.cpp.o
+  [138/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/ShadowCamera.cpp.o
+  [139/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Renderer.cpp.o
+  [140/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/References.cpp.o
+  [141/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Tasks/TaskComplex.cpp.o
+  [142/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Tasks/TaskTimer.cpp.o
+  [143/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/SimpleTransform.cpp.o
+  [144/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Tasks/TaskSimple.cpp.o
+  [145/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/StreamingInfo.cpp.o
+  [146/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Shadows.cpp.o
+  [147/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Tasks/Task.cpp.o
+  [148/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Tasks/TaskTypes/TaskComplexEnterCar.cpp.o
+  [149/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Tasks/TaskTypes/TaskSimpleRunNamedAnim.cpp.o
+  [150/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Tasks/TaskTypes/TaskSimpleSlideToCoord.cpp.o
+  [151/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Tasks/TaskTypes/TaskSimpleAnim.cpp.o
+  [152/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Tasks/TaskManager.cpp.o
+  [153/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Tasks/TaskTypes/TaskComplexEnterCarAsDriver.cpp.o
+  [154/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Streaming.cpp.o
+  [155/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Textures/TextureDatabase.cpp.o
+  [156/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Textures/TextureListing.cpp.o
+  [157/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/TimeCycle.cpp.o
+  [158/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Textures/TextureDatabaseEntry.cpp.o
+  [159/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Textures/TextureDatabaseRuntime.cpp.o
+  [160/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Textures/TextureListingContainer.cpp.o
+  [161/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Timer.cpp.o
+  [162/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/dialogs/inputwidget.cpp.o
+  [163/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/dialogs/content.cpp.o
+  [164/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/dialogs/dialog.cpp.o
+  [165/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/chat.cpp.o
+  [166/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Widgets/AdjustableButton.cpp.o
+  [167/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/dialogs/msgbox.cpp.o
+  [168/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Widgets/AdjustableHUD.cpp.o
+  [169/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/TxdStore.cpp.o
+  [170/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/dialogs/tablistwidget.cpp.o
+  [171/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/dialogs/listwidget.cpp.o
+  [172/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/playertablist.cpp.o
+  [173/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Widgets/WidgetRegion.cpp.o
+  [174/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Widgets/WidgetButton.cpp.o
+  [175/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Widgets/TouchInterface.cpp.o
+  [176/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/buttonpanel.cpp.o
+  [177/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Widgets/WidgetRadar.cpp.o
+  [178/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Widgets/WidgetRegionLook.cpp.o
+  [179/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/VisibilityPlugins.cpp.o
+  [180/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/keyboard.cpp.o
+  [181/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/Widgets/WidgetGta.cpp.o
+  [182/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/aimstuff.cpp.o
+  [183/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/World_Helper.cpp.o
+  [184/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/font.cpp.o
+  [185/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/multitouch.cpp.o
+  [186/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/actor.cpp.o
+  [187/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/events.cpp.o
+  [188/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/radarcolors.cpp.o
+  [189/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/World.cpp.o
+  [190/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/materialtextgenerator.cpp.o
+  [191/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/object.cpp.o
+  [192/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game_sa/CTextureDatabaseRuntime.cpp.o
+  [193/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/opengl.cpp.o
+  [194/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/hooks.cpp.o
+  [195/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/game.cpp.o
+  [196/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/pad.cpp.o
+  [197/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/scripting.cpp.o
+  [198/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/rgba.cpp.o
+  [199/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/sprite2d.cpp.o
+  [200/445] Building C object opus/CMakeFiles/opus.dir/src/opus_multistream.c.o
+  [201/445] Building C object opus/CMakeFiles/opus.dir/src/opus_decoder.c.o
+  [202/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/patches.cpp.o
+  [203/445] Building C object opus/CMakeFiles/opus.dir/src/opus_encoder.c.o
+  [204/445] Building C object opus/CMakeFiles/opus.dir/src/opus_multistream_decoder.c.o
+  [205/445] Building C object opus/CMakeFiles/opus.dir/src/mapping_matrix.c.o
+  [206/445] Building C object opus/CMakeFiles/opus.dir/src/repacketizer.c.o
+  [207/445] Building C object opus/CMakeFiles/opus.dir/src/opus_projection_decoder.c.o
+  [208/445] Building C object opus/CMakeFiles/opus.dir/src/mlp_data.c.o
+  [209/445] Building C object opus/CMakeFiles/opus.dir/src/opus_projection_encoder.c.o
+  [210/445] Building C object opus/CMakeFiles/opus.dir/src/mlp.c.o
+  [211/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/textdraw.cpp.o
+  [212/445] Building C object opus/CMakeFiles/opus.dir/silk/decode_frame.c.o
+  [213/445] Building C object opus/CMakeFiles/opus.dir/src/opus_multistream_encoder.c.o
+  [214/445] Building C object opus/CMakeFiles/opus.dir/silk/code_signs.c.o
+  [215/445] Building C object opus/CMakeFiles/opus.dir/silk/CNG.c.o
+  [216/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/snapshothelper.cpp.o
+  [217/445] Building C object opus/CMakeFiles/opus.dir/silk/init_decoder.c.o
+  [218/445] Building C object opus/CMakeFiles/opus.dir/silk/decoder_set_fs.c.o
+  [219/445] Building C object opus/CMakeFiles/opus.dir/silk/enc_API.c.o
+  [220/445] Building C object opus/CMakeFiles/opus.dir/silk/decode_pulses.c.o
+  [221/445] Building C object opus/CMakeFiles/opus.dir/silk/decode_parameters.c.o
+  [222/445] Building C object opus/CMakeFiles/opus.dir/src/analysis.c.o
+  [223/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/imguirenderer.cpp.o
+  [224/445] Building C object opus/CMakeFiles/opus.dir/silk/dec_API.c.o
+  [225/445] Building C object opus/CMakeFiles/opus.dir/silk/decode_core.c.o
+  [226/445] Building C object opus/CMakeFiles/opus.dir/silk/decode_indices.c.o
+  [227/445] Building C object opus/CMakeFiles/opus.dir/silk/interpolate.c.o
+  [228/445] Building C object opus/CMakeFiles/opus.dir/silk/LP_variable_cutoff.c.o
+  [229/445] Building C object opus/CMakeFiles/opus.dir/silk/tables_pulses_per_block.c.o
+  [230/445] Building C object opus/CMakeFiles/opus.dir/silk/gain_quant.c.o
+  [231/445] Building C object opus/CMakeFiles/opus.dir/silk/encode_indices.c.o
+  [232/445] Building C object opus/CMakeFiles/opus.dir/silk/NLSF_decode.c.o
+  [233/445] Building C object opus/CMakeFiles/opus.dir/silk/encode_pulses.c.o
+  [234/445] Building C object opus/CMakeFiles/opus.dir/silk/tables_gain.c.o
+  [235/445] Building C object opus/CMakeFiles/opus.dir/silk/shell_coder.c.o
+  [236/445] Building C object opus/CMakeFiles/opus.dir/silk/tables_NLSF_CB_NB_MB.c.o
+  [237/445] Building C object opus/CMakeFiles/opus.dir/silk/tables_LTP.c.o
+  [238/445] Building C object opus/CMakeFiles/opus.dir/silk/tables_pitch_lag.c.o
+  [239/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/vehicle.cpp.o
+  [240/445] Building C object opus/CMakeFiles/opus.dir/silk/tables_other.c.o
+  [241/445] Building C object opus/CMakeFiles/opus.dir/silk/tables_NLSF_CB_WB.c.o
+  [242/445] Building C object opus/CMakeFiles/opus.dir/silk/quant_LTP_gains.c.o
+  [243/445] Building C object opus/CMakeFiles/opus.dir/silk/NSQ.c.o
+  [244/445] Building C object opus/CMakeFiles/opus.dir/silk/VQ_WMat_EC.c.o
+  [245/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/playerped.cpp.o
+  [246/445] Building C object opus/CMakeFiles/opus.dir/silk/control_audio_bandwidth.c.o
+  [247/445] Building C object opus/CMakeFiles/opus.dir/silk/PLC.c.o
+  [248/445] Building C object opus/CMakeFiles/opus.dir/silk/HP_variable_cutoff.c.o
+  [249/445] Building C object opus/CMakeFiles/opus.dir/silk/NLSF_unpack.c.o
+  [250/445] Building C object opus/CMakeFiles/opus.dir/silk/process_NLSFs.c.o
+  [251/445] Building C object opus/CMakeFiles/opus.dir/silk/VAD.c.o
+  [252/445] Building C object opus/CMakeFiles/opus.dir/silk/NSQ_del_dec.c.o
+  [253/445] Building C object opus/CMakeFiles/opus.dir/silk/NLSF_encode.c.o
+  [254/445] Building C object opus/CMakeFiles/opus.dir/silk/NLSF_VQ.c.o
+  [255/445] Building C object opus/CMakeFiles/opus.dir/silk/check_control_input.c.o
+  [256/445] Building C object opus/CMakeFiles/opus.dir/silk/control_SNR.c.o
+  [257/445] Building C object opus/CMakeFiles/opus.dir/silk/NLSF_del_dec_quant.c.o
+  [258/445] Building C object opus/CMakeFiles/opus.dir/silk/init_encoder.c.o
+  [259/445] Building C object opus/CMakeFiles/opus.dir/silk/bwexpander_32.c.o
+  [260/445] Building C object opus/CMakeFiles/opus.dir/silk/stereo_MS_to_LR.c.o
+  [261/445] Building C object opus/CMakeFiles/opus.dir/silk/bwexpander.c.o
+  [262/445] Building C object opus/CMakeFiles/opus.dir/silk/stereo_LR_to_MS.c.o
+  [263/445] Building C object opus/CMakeFiles/opus.dir/silk/control_codec.c.o
+  [264/445] Building C object opus/CMakeFiles/opus.dir/silk/ana_filt_bank_1.c.o
+  [265/445] Building C object opus/CMakeFiles/opus.dir/silk/decode_pitch.c.o
+  [266/445] Building C object opus/CMakeFiles/opus.dir/silk/pitch_est_tables.c.o
+  [267/445] Building C object opus/CMakeFiles/opus.dir/silk/biquad_alt.c.o
+  [268/445] Building C object opus/CMakeFiles/opus.dir/silk/debug.c.o
+  [269/445] Building C object opus/CMakeFiles/opus.dir/silk/NLSF_VQ_weights_laroia.c.o
+  [270/445] Building C object opus/CMakeFiles/opus.dir/silk/resampler.c.o
+  [271/445] Building C object opus/CMakeFiles/opus.dir/silk/A2NLSF.c.o
+  [272/445] Building C object opus/CMakeFiles/opus.dir/silk/lin2log.c.o
+  [273/445] Building C object opus/CMakeFiles/opus.dir/silk/NLSF_stabilize.c.o
+  [274/445] Building C object opus/CMakeFiles/opus.dir/silk/log2lin.c.o
+  [275/445] Building C object opus/CMakeFiles/opus.dir/silk/inner_prod_aligned.c.o
+  [276/445] Building C object opus/CMakeFiles/opus.dir/silk/table_LSF_cos.c.o
+  [277/445] Building C object opus/CMakeFiles/opus.dir/silk/NLSF2A.c.o
+  [278/445] Building C object opus/CMakeFiles/opus.dir/silk/resampler_rom.c.o
+  [279/445] Building C object opus/CMakeFiles/opus.dir/silk/resampler_private_AR2.c.o
+  [280/445] Building C object opus/CMakeFiles/opus.dir/silk/LPC_analysis_filter.c.o
+  [281/445] Building C object opus/CMakeFiles/opus.dir/silk/LPC_inv_pred_gain.c.o
+  [282/445] Building C object opus/CMakeFiles/opus.dir/silk/resampler_private_IIR_FIR.c.o
+  [283/445] Building C object opus/CMakeFiles/opus.dir/silk/resampler_private_up2_HQ.c.o
+  [284/445] Building C object opus/CMakeFiles/opus.dir/silk/sum_sqr_shift.c.o
+  [285/445] Building C object opus/CMakeFiles/opus.dir/silk/sigm_Q15.c.o
+  [286/445] Building C object opus/CMakeFiles/opus.dir/silk/stereo_decode_pred.c.o
+  [287/445] Building C object opus/CMakeFiles/opus.dir/silk/sort.c.o
+  [288/445] Building C object opus/CMakeFiles/opus.dir/silk/stereo_encode_pred.c.o
+  [289/445] Building C object opus/CMakeFiles/opus.dir/silk/resampler_down2.c.o
+  [290/445] Building C object opus/CMakeFiles/opus.dir/silk/resampler_private_down_FIR.c.o
+  [291/445] Building C object opus/CMakeFiles/opus.dir/silk/resampler_down2_3.c.o
+  [292/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/game/util.cpp.o
+  [293/445] Building C object opus/CMakeFiles/opus.dir/silk/LPC_fit.c.o
+  [294/445] Building C object opus/CMakeFiles/opus.dir/celt/celt.c.o
+  [295/445] Building C object opus/CMakeFiles/opus.dir/silk/stereo_find_predictor.c.o
+  [296/445] Building C object opus/CMakeFiles/opus.dir/silk/stereo_quant_pred.c.o
+  [297/445] Building C object opus/CMakeFiles/opus.dir/celt/entcode.c.o
+  [298/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/imguiwrapper.cpp.o
+  [299/445] Building C object opus/CMakeFiles/opus.dir/celt/cwrs.c.o
+  [300/445] Building C object opus/CMakeFiles/opus.dir/silk/float/regularize_correlations_FLP.c.o
+  [301/445] Building C object opus/CMakeFiles/opus.dir/celt/entdec.c.o
+  [302/445] Building C object opus/CMakeFiles/opus.dir/silk/float/LTP_scale_ctrl_FLP.c.o
+  [303/445] Building C object opus/CMakeFiles/opus.dir/silk/float/LTP_analysis_filter_FLP.c.o
+  [304/445] Building C object opus/CMakeFiles/opus.dir/silk/float/residual_energy_FLP.c.o
+  [305/445] Building C object opus/CMakeFiles/opus.dir/celt/mathops.c.o
+  [306/445] Building C object opus/CMakeFiles/opus.dir/celt/entenc.c.o
+  [307/445] Building C object opus/CMakeFiles/opus.dir/silk/float/process_gains_FLP.c.o
+  [308/445] Building C object opus/CMakeFiles/opus.dir/celt/laplace.c.o
+  [309/445] Building C object opus/CMakeFiles/opus.dir/silk/float/noise_shape_analysis_FLP.c.o
+  [310/445] Building C object opus/CMakeFiles/opus.dir/celt/modes.c.o
+  [311/445] Building C object opus/CMakeFiles/opus.dir/celt/mdct.c.o
+  [312/445] Building C object opus/CMakeFiles/opus.dir/celt/kiss_fft.c.o
+  [313/445] Building C object opus/CMakeFiles/opus.dir/silk/float/find_LPC_FLP.c.o
+  [314/445] Building C object opus/CMakeFiles/opus.dir/silk/float/corrMatrix_FLP.c.o
+  [315/445] Building C object opus/CMakeFiles/opus.dir/celt/celt_lpc.c.o
+  [316/445] Building C object opus/CMakeFiles/opus.dir/celt/celt_decoder.c.o
+  [317/445] Building C object opus/CMakeFiles/opus.dir/silk/float/apply_sine_window_FLP.c.o
+  [318/445] Building C object opus/CMakeFiles/opus.dir/celt/quant_bands.c.o
+  [319/445] Building C object opus/CMakeFiles/opus.dir/celt/vq.c.o
+  [320/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/gui.cpp.o
+  [321/445] Building C object opus/CMakeFiles/opus.dir/silk/float/find_pred_coefs_FLP.c.o
+  [322/445] Building C object opus/CMakeFiles/opus.dir/celt/pitch.c.o
+  [323/445] Building C object opus/CMakeFiles/opus.dir/silk/float/find_LTP_FLP.c.o
+  [324/445] Building C object opus/CMakeFiles/opus.dir/silk/float/find_pitch_lags_FLP.c.o
+  [325/445] Building C object opus/CMakeFiles/opus.dir/celt/rate.c.o
+  [326/445] Building C object opus/CMakeFiles/opus.dir/celt/bands.c.o
+  [327/445] Building C object opus/CMakeFiles/opus.dir/silk/float/LPC_analysis_filter_FLP.c.o
+  [328/445] Building C object opus/CMakeFiles/opus.dir/silk/float/encode_frame_FLP.c.o
+  [329/445] Building C object opus/CMakeFiles/opus.dir/celt/celt_encoder.c.o
+  [330/445] Linking C static library opus\libopus.a
+  [331/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/widgets/label.cpp.o
+  [332/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/uisettings.cpp.o
+  [333/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/widgets/button.cpp.o
+  [334/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/splashscreen.cpp.o
+  [335/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/log.cpp.o
+  [336/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/widgets/image.cpp.o
+  [337/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/widgets/editbox.cpp.o
+  [338/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/widgets/layout.cpp.o
+  [339/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/widgets/progressbar.cpp.o
+  [340/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/widget.cpp.o
+  [341/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/widgets/listbox.cpp.o
+  [342/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/java/jniutil.cpp.o
+  [343/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/samp_widgets/spawn.cpp.o
+  [344/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/main.cpp.o
+  [345/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/gui/widgets/scrollpanel.cpp.o
+  [346/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/java/editobject.cpp.o
+  [347/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/actorpool.cpp.o
+  [348/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/menupool.cpp.o
+  [349/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/gangzonepool.cpp.o
+  [350/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/playerpool.cpp.o
+  [351/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/objectpool.cpp.o
+  [352/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/pickuppool.cpp.o
+  [353/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/playerbubblepool.cpp.o
+  [354/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/remoteplayer.cpp.o
+  [355/445] Building C object multiplayer/CMakeFiles/multiplayer.dir/vendor/SimpleIni/ConvertUTF.c.o
+  [356/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/localplayer.cpp.o
+  [357/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/netrpc.cpp.o
+  [358/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/textdrawpool.cpp.o
+  [359/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/netgame.cpp.o
+  [360/445] Building C object multiplayer/CMakeFiles/multiplayer.dir/vendor/inih/ini.c.o
+  [361/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/vehiclepool.cpp.o
+  [362/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/BitStream_NoTemplate.cpp.o
+  [363/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/BitStream.cpp.o
+  [364/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/AsynchronousFileIO.cpp.o
+  [365/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/CheckSum.cpp.o
+  [366/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/quaternion/quaternion.cpp.o
+  [367/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/DS_ByteQueue.cpp.o
+  [368/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/util/CUtil.cpp.o
+  [369/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/armhook/patch.cpp.o
+  [370/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/CommandParserInterface.cpp.o
+  [371/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/DataBlockEncryptor.cpp.o
+  [372/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/nv_event.cpp.o
+  [373/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/encoding/encoding.cpp.o
+  [374/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/ExtendedOverlappedPool.cpp.o
+  [375/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/EncodeClassName.cpp.o
+  [376/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/FileOperations.cpp.o
+  [377/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/GetTime.cpp.o
+  [378/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/playertags.cpp.o
+  [379/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/textlabelpool.cpp.o
+  [380/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/InternalPacketPool.cpp.o
+  [381/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/DS_HuffmanEncodingTree.cpp.o
+  [382/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/PluginInterface.cpp.o
+  [383/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/DataCompressor.cpp.o
+  [384/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/NetworkTypes.cpp.o
+  [385/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/LinuxStrings.cpp.o
+  [386/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/DS_Table.cpp.o
+  [387/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/RPCMap.cpp.o
+  [388/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/inih/cpp/INIReader.cpp.o
+  [389/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/RakSleep.cpp.o
+  [390/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/RakNetStatistics.cpp.o
+  [391/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/LogCommandParser.cpp.o
+  [392/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/Rand.cpp.o
+  [393/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/net/scriptrpc.cpp.o
+  [394/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/settings.cpp.o
+  [395/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/SAMP/SAMPRPC.cpp.o
+  [396/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/RakNetCommandParser.cpp.o
+  [397/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/SimpleMutex.cpp.o
+  [398/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/RakNetworkFactory.cpp.o
+  [399/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/StringTable.cpp.o
+  [400/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/SHA1.cpp.o
+  [401/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/SystemDatabaseServer.cpp.o
+  [402/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/SystemAddressList.cpp.o
+  [403/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/StringCompressor.cpp.o
+  [404/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/SystemDatabaseClient.cpp.o
+  [405/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/TCPInterface.cpp.o
+  [406/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/_findfirst.cpp.o
+  [407/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/TableSerializer.cpp.o
+  [408/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/TelnetTransport.cpp.o
+  [409/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/rijndael.cpp.o
+  [410/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/rakserver.cpp.o
+  [411/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/imgui/imgui_widgets.cpp.o
+  [412/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/imgui/imgui_draw.cpp.o
+  [413/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/SAMP/samp_netencr.cpp.o
+  [414/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/RakClient.cpp.o
+  [415/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/SAMP/samp_auth.cpp.o
+  [416/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/ControlPacket.cpp.o
+  [417/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/SocketLayer.cpp.o
+  [418/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/Channel.cpp.o
+  [419/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/ReliabilityLayer.cpp.o
+  [420/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/LocalStream.cpp.o
+  [421/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/GlobalStream.cpp.o
+  [422/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/PluginConfig.cpp.o
+  [423/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/imgui/imgui.cpp.o
+  [424/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/Effect.cpp.o
+  [425/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/Parameter.cpp.o
+  [426/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/MicroIcon.cpp.o
+  [427/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/vendor/raknet/RakPeer.cpp.o
+  [428/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/SlideController.cpp.o
+  [429/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/Playback.cpp.o
+  [430/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/VoicePacket.cpp.o
+  [431/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/Record.cpp.o
+  [432/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/StreamInfo.cpp.o
+  [433/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/SetController.cpp.o
+  [434/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/Network.cpp.o
+  [435/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/include/util/Timer.cpp.o
+  [436/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/include/util/Render.cpp.o
+  [437/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/StreamAtPoint.cpp.o
+  [438/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/StreamAtObject.cpp.o
+  [439/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/SpeakerList.cpp.o
+  [440/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/include/util/Samp.cpp.o
+  [441/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/Stream.cpp.o
+  [442/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/Plugin.cpp.o
+  [443/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/StreamAtPlayer.cpp.o
+  [444/445] Building CXX object multiplayer/CMakeFiles/multiplayer.dir/voice_new/StreamAtVehicle.cpp.o
+  [445/445] Linking CXX shared library "C:\Users\hp\Desktop\����� �����\GrandUZ-New\launcher\app\build\intermediates\cxx\RelWithDebInfo\4k3b4v1z\obj\armeabi-v7a\libmultiplayer.so"
+  FAILED: C:/Users/hp/Desktop/����� �����/GrandUZ-New/launcher/app/build/intermediates/cxx/RelWithDebInfo/4k3b4v1z/obj/armeabi-v7a/libmultiplayer.so 
+  cmd.exe /C "cd . && C:\Users\hp\AppData\Local\Android\Sdk\ndk\26.2.11394342\toolchains\llvm\prebuilt\windows-x86_64\bin\clang++.exe --target=armv7-none-linux-androideabi26 --sysroot=C:/Users/hp/AppData/Local/Android/Sdk/ndk/26.2.11394342/toolchains/llvm/prebuilt/windows-x86_64/sysroot -fPIC -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -w -s -g -fvisibility=hidden -pthread -Wall -O3 -fexceptions -O2 -g -DNDEBUG  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384 -Wl,--gc-sections  -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384 -shared -Wl,-soname,libmultiplayer.so -o "C:\Users\hp\Desktop\����� �����\GrandUZ-New\launcher\app\build\intermediates\cxx\RelWithDebInfo\4k3b4v1z\obj\armeabi-v7a\libmultiplayer.so" @CMakeFiles\multiplayer.rsp  && cd ."
+  clang++: error: no such file or directory: 'C:/Users/hp/Desktop/<CD><EE><E2><E0><FF> <EF><E0><EF><EA><E0>/GrandUZ-New/launcher/app/src/main/cpp/multiplayer/vendor/bass/libs/armeabi-v7a/libbass.so'
+
+  ninja: build stopped: subcommand failed.
+  
+  C++ build system [build] failed while executing:
+      @echo off
+      "C:\\Users\\hp\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+        -C ^
+        "C:\\Users\\hp\\Desktop\\Новая папка\\GrandUZ-New\\launcher\\app\\.cxx\\RelWithDebInfo\\4k3b4v1z\\armeabi-v7a" ^
+        multiplayer
+    from C:\Users\hp\Desktop\Новая папка\GrandUZ-New\launcher\app
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+3: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':app:processVer_releaseReleaseMainManifest'.
+> Manifest merger failed : Attribute application@icon value=(@mipmap/ic_launcher) from AndroidManifest.xml:52:9-43
+  	is also present at [com.github.Triggertrap:SeekArc:v1.1] AndroidManifest.xml:36:9-45 value=(@drawable/ic_launcher).
+  	Suggestion: add 'tools:replace="android:icon"' to <application> element at AndroidManifest.xml:47:5-99:19 to override.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.0-milestone-1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 2m 48s
+28 actionable tasks: 28 executed
