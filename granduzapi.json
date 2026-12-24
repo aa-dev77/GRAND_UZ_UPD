@@ -1,7 +1,7 @@
 {
   "project": "grand-uz-2",
   "clientVersionCode": 36,
-  "gameFilesVersionCode": 32,
+  "gameFilesVersionCode": 33,
   "fullCacheVersionCode": 20,
   "URL_CLIENT": "https://github.com/aa-dev77/GRAND_UZ_UPD/releases/download/grand-uz-launcher36/GrandUZ.apk",
   "URL_GAME_FILES": "https://github.com/aa-dev77/GRAND_UZ_UPD/releases/download/grand-uz-2-v20/game.zip",
@@ -28,9 +28,10 @@
     28,
     29,
     30,
-    31
+    31,
+    32
   ],
   "updateFromVersionCode": 20,
-  "URL_GAME_FILES_UPD": "https://github.com/aa-dev77/GRAND_UZ_UPD/releases/download/grand-uz-cache32/update.zip",
-  "updateSha256": "e3a2640017ff8702eb563df568d5ed36c448770c4a6638ceb8221db6e664062b"
+  "URL_GAME_FILES_UPD": "https://github.com/aa-dev77/GRAND_UZ_UPD/releases/download/grand-uz-cache33/update.zip",
+  "updateSha256": "756f2275ee2ec6895244b3de35d6e1001cd5898a379916c6c4be7c63ec7f0993"
 }
